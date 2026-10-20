@@ -1,115 +1,147 @@
 # Hi 👋, I'm Rhythm Sharma
 
-### AI Engineer | Generative AI | Agentic AI | LLM Applications
+### AI Engineer | Generative AI | Agentic AI | Machine Learning
 
-I build AI-powered applications, intelligent agents, and automation systems using Python, LLMs, and modern AI frameworks. My interests include agentic workflows, voice AI, Retrieval-Augmented Generation (RAG), and practical AI engineering.
+I build AI-powered applications and intelligent workflows using Python, LLMs, and modern AI frameworks. I'm interested in agentic systems, Retrieval-Augmented Generation (RAG), conversational AI, and practical AI engineering.
 
-- 🤖 Building AI agents, LLM applications, and automation workflows
-- 🎙️ Working on real-time voice AI and conversational systems
-- 🔍 Developing web scraping, information extraction, and AI interview systems
-- 🧪 Research experience in explainable AI, NLP, and code-mixed Hindi-English text
+- 🤖 Exploring Agentic AI, LLM applications, and intelligent automation
+- 🧠 Working with RAG, semantic search, and AI application development
+- 📊 Experience in Machine Learning, NLP, and data analysis
+- 🔬 Research experience in Explainable AI and code-mixed Hindi-English text
 - 🎓 B.Tech in Computer Science and Engineering
 - 📫 Reach me at **[rhythm22sharma@gmail.com](mailto:rhythm22sharma@gmail.com)**
 
 ---
 
-## 🚀 What I'm Building
-
-- **AI Voice Agents** — Real-time inbound and outbound calling with Twilio, speech-to-text, LLM response generation, text-to-speech, and WebSocket-based audio streaming.
-- **Universal Web Scraper** — A scalable scraping workflow for extracting structured information from diverse web sources, using Celery and Redis for asynchronous task processing.
-- **AI Interview Platform** — AI-driven interview interactions and response processing to support automated interview workflows.
-- **Multi-Agent Sales Automation** — A LangGraph-based workflow for lead discovery, enrichment, ICP matching, lead scoring, and personalized outreach email drafting.
-- **Social Media Automation Agent** — A LangGraph orchestration system coordinating Trend, Campaign, Image, Content, and Post Scheduler agents.
-
 ## 🛠️ Technical Skills
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+### Programming Languages
 
-### AI, LLMs & Agentic Systems
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+<p align="left">
+  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/></a>
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40" alt="MySQL"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/></a>
+  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/></a>
+</p>
 
-### Backend, Data & Infrastructure
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-5B46E8?style=for-the-badge)
-![Pinecone](https://img.shields.io/badge/Pinecone-00897B?style=for-the-badge)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### Generative AI & Agentic AI
 
-### Web Development & Cloud
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" alt="LLMs"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-00897B?style=for-the-badge" alt="Prompt Engineering"/>
+  <a href="https://huggingface.co/" target="_blank"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+</p>
+
+### Machine Learning & Data Science
+
+<p align="left">
+  <a href="https://scikit-learn.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="Scikit-learn"/></a>
+  <a href="https://pandas.pydata.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/></a>
+  <a href="https://numpy.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/></a>
+  <a href="https://matplotlib.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" width="40" height="40" alt="Matplotlib"/></a>
+  <a href="https://seaborn.pydata.org/" target="_blank"><img src="https://seaborn.pydata.org/_static/logo-wide-lightbg.svg" height="40" alt="Seaborn"/></a>
+</p>
+
+### Backend & APIs
+
+<p align="left">
+  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI"/></a>
+  <a href="https://flask.palletsprojects.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40" height="40" alt="Flask"/></a>
+  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/></a>
+  <a href="https://redis.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40" height="40" alt="Redis"/></a>
+</p>
+
+### Vector Databases & Infrastructure
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ChromaDB-5B46E8?style=for-the-badge" alt="ChromaDB"/>
+  <img src="https://img.shields.io/badge/Pinecone-00897B?style=for-the-badge" alt="Pinecone"/>
+  <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git"/></a>
+  <a href="https://github.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/></a>
+  <a href="https://aws.amazon.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="60" height="40" alt="AWS"/></a>
+  <a href="https://cloud.google.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" width="40" height="40" alt="Google Cloud"/></a>
+</p>
+
+### Web Development
+
+<p align="left">
+  <a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40" alt="React"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" alt="HTML5"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/></a>
+  <a href="https://tailwindcss.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS"/></a>
+  <a href="https://getbootstrap.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="40" height="40" alt="Bootstrap"/></a>
+</p>
 
 ---
 
-## 💻 Selected Projects
+## 💻 Personal Projects
 
-### 🤖 AI Trip Planner
-An AI-powered trip-planning application that combines agentic workflows with travel information, place discovery, weather data, and expense estimation.
+### ✈️ AI Trip Planner
 
-**Tech:** Python, LangChain, LangGraph, FastAPI, Streamlit, Groq
+An AI-powered travel planning application designed to help users explore destinations, discover places, check weather information, and estimate travel expenses.
+
+**Tech Stack:** Python, LangChain, LangGraph, FastAPI, Streamlit, Groq
 
 ### 📚 MindBridge — Document Question Answering
-A document-based RAG application that retrieves relevant information from PDFs and generates contextual answers with source citations.
 
-**Tech:** Python, LangChain, FastAPI, Next.js, ChromaDB, Groq
+A document-based question-answering application that uses Retrieval-Augmented Generation to retrieve relevant PDF content and generate contextual answers with citations.
+
+**Tech Stack:** Python, LangChain, FastAPI, Next.js, ChromaDB, Groq
 
 ### 📊 Telecom Customer Churn Prediction
-A machine learning project for customer churn prediction, including exploratory data analysis, model training, evaluation, and an application interface.
 
-**Tech:** Python, Pandas, Scikit-learn, Matplotlib, Flask, Power BI
+A machine learning application for predicting customer churn, supported by exploratory data analysis, model evaluation, and an interactive application interface.
+
+**Tech Stack:** Python, Pandas, Scikit-learn, Matplotlib, Seaborn, Flask, Power BI
 
 ### 🎯 SHL Assessment Recommender
-An assessment recommendation application designed to retrieve and recommend relevant assessments based on user requirements.
 
-**Tech:** Python, FastAPI, embeddings, information retrieval
+An assessment recommendation system designed to retrieve and recommend relevant assessments based on user requirements.
 
-### 🔬 Research: Explainable AI for Code-Mixed Text
-Contributed to research on the usability and explainability of a misogyny classification system using code-mixed Hindi-English Reddit comments.
+**Tech Stack:** Python, FastAPI, Embeddings, Information Retrieval
 
-**Focus:** NLP, data annotation, explainable AI, LLM research, and usability evaluation.
+🔗 Explore more projects in my [GitHub repositories](https://github.com/Rhythm22Sharma?tab=repositories).
 
 ---
 
-## 🔬 Research & Publication
+## 🔬 Research Experience
 
-**Enhancing Misogyny Classification in Code-mixed Hindi-English with Rationales**
+### Research Intern — Dundalk Institute of Technology, Ireland
 
-Research conducted during my internship with Dundalk Institute of Technology, Ireland.
+**Research Project:** Usability and Explainability Evaluation of a Misogyny Classifier
 
-- Worked with code-mixed Hindi-English Reddit comments for misogyny classification research.
-- Contributed to annotation, data preprocessing, and rationale evaluation.
-- Explored explainability methods and usability evaluation for AI classification systems.
+- Contributed to research involving code-mixed Hindi-English Reddit comments for misogyny classification.
+- Worked on data annotation, preprocessing, validation, and rationale-based explainability.
+- Reviewed research on Large Language Models, hate speech detection, and Explainable AI.
+- Explored usability and explainability evaluation for AI classification systems.
 
 📄 [Research Internship Certificate](https://drive.google.com/file/d/1vpUsBTmxAOn9Lkac0NVaBcWQo9Bbuoub/view?usp=sharing)
 
+**Research Publication:** *Enhancing Misogyny Classification in Code-mixed Hindi-English with Rationales* — AICS 2025.
+
 ---
 
-## 📈 GitHub Stats
+## 🎓 Education
+
+**B.Tech — Computer Science and Engineering**
+
+Geetanjali Institute of Technical Studies, Udaipur  
+Rajasthan Technical University, Kota
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rhythm22Sharma&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rhythm22Sharma&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Rhythm22Sharma&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rhythm22Sharma&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rhythm22Sharma&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Rhythm22Sharma&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </p>
 
 ---
@@ -117,19 +149,13 @@ Research conducted during my internship with Dundalk Institute of Technology, Ir
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/rhythm-sharma-14598b267/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Rhythm22Sharma" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:rhythm22sharma@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/rhythm-sharma-14598b267/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Rhythm22Sharma" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="mailto:rhythm22sharma@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
 <p align="center">
-  <i>Building useful AI systems, one workflow at a time.</i>
+  <i>Building intelligent systems and turning ideas into practical AI applications.</i>
 </p>
